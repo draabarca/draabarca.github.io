@@ -1,4 +1,14 @@
+# Sistema y editores
+.DS_Store
+Thumbs.db
+*.bak*
+*.backup
+*~
+.vscode/
+.idea/
 
-# Respaldos locales
+# Carpetas locales de respaldo o pruebas
+respaldos_anteriores/
+backups/
 backups-html/
-backups-legales/
+pruebas/
